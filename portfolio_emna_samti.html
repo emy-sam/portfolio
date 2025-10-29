@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emna Samti — Voix Off</title>
+  <meta name="description" content="Emna Samti — Voix douce et expressive pour publicités, narrations, e-learning et documentaires." />
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --card:#0f0f10;
+      --muted:#bdb6a6;
+      --gold:#c9a65b;
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#050505);color:#efece6}
+    .container{max-width:980px;margin:36px auto;padding:28px}
+
+    header{display:flex;gap:20px;align-items:center}
+    .logo{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,#111,#0b0b0b);display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,0.03);box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    .logo h1{font-size:22px;margin:0;color:var(--gold);letter-spacing:0.6px}
+    .hero{flex:1}
+    .name{font-size:28px;margin:0 0 6px 0;letter-spacing:0.3px}
+    .slogan{color:var(--muted);margin:0 0 12px 0}
+
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);margin-top:18px;border:1px solid rgba(255,255,255,0.04)}
+
+    /* audio demo */
+    .demo-top{display:grid;grid-template-columns:1fr 220px;gap:18px;align-items:center}
+    .demo-info h3{margin:0 0 8px 0;color:var(--gold)}
+    .demo-info p{margin:0;color:var(--muted)}
+    audio{width:100%;height:48px;background:var(--glass);border-radius:12px;padding:8px}
+
+    /* demos list */
+    .demos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+    .demo-item{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .demo-item a{color:var(--gold);text-decoration:none;font-weight:600}
+    .meta{color:var(--muted);font-size:13px;margin-top:8px}
+
+    /* contact */
+    .contact{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .btn{background:linear-gradient(90deg,var(--gold),#deb86e);color:#0b0b0b;padding:10px 14px;border-radius:12px;font-weight:600;text-decoration:none;transition:opacity .2s}
+    .btn:hover{opacity:.9}
+
+    footer{color:var(--muted);font-size:13px;margin-top:28px;text-align:center}
+
+    @media (max-width:700px){.demo-top{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" aria-hidden>
+        <h1>ES</h1>
+      </div>
+      <div class="hero">
+        <p class="name">Emna Samti</p>
+        <p class="slogan">Une voix douce et expressive qui donne vie à vos projets.</p>
+      </div>
+    </header>
+
+    <!-- Main demo (top) -->
+    <section class="card" id="main-demo">
+      <div class="demo-top">
+        <div class="demo-info">
+          <h3>Démo vocale principale</h3>
+          <p>Écoute une démo représentative — ambiance studio, clair et professionnel. (Format MP3)</p>
+          <p class="meta">Durée recommandée : 30–60 secondes • Adaptable pour publicité, narration et e-learning</p>
+        </div>
+        <div>
+          <!-- Assure-toi que le fichier voice1.mp3 est dans le même dossier -->
+          <audio controls preload="metadata">
+            <source src="assets/voice1.mp3" type="audio/mpeg">
+            Ton navigateur ne supporte pas l'élément audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demos list -->
+    <section class="card" id="demos">
+      <h3 style="margin:0 0 8px 0;color:var(--gold)">Mes démos & vidéos</h3>
+      <p style="margin:0 0 12px 0;color:var(--muted)">Cliquer pour ouvrir dans un nouvel onglet.</p>
+      <div class="demos-grid">
+        <div class="demo-item">
+          <a href="https://www.facebook.com/reel/1417471845968479?rdid=oSzEaiWsOwA2AoFs&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F16cMpo2anG%2F#" target="_blank" rel="noopener">Publicité — Facebook Reel</a>
+          <div class="meta">Extrait publicitaire (Facebook Reel)</div>
+        </div>
+
+        <div class="demo-item">
+          <a href="https://www.facebook.com/story.php?story_fbid=122103589664924212&id=61577726375459&rdid=PSkDKLikArNRfleS#" target="_blank" rel="noopener">Narration — Facebook Story</a>
+          <div class="meta">Narration et voix off pour contenu court</div>
+        </div>
+
+        <div class="demo-item">
+          <a href="https://www.instagram.com/p/DO3YFhAAKod/?igsh=MTVheTh0aGJiZHE0Zw==" target="_blank" rel="noopener">Démonstration — Instagram</a>
+          <div class="meta">Post Instagram (extrait vocal)</div>
+        </div>
+
+        <div class="demo-item">
+          <!-- autres fichiers audio -->
+          <audio controls preload="metadata">
+            <source src="assets/voice2.mp3" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice3.mp3" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice5.mp3" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice6.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+        <div class="demo-item">
+          <!-- autres fichiers audio -->
+          <audio controls preload="metadata">
+            <source src="assets/voice4.mp3.unknown" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice7.mp3.unknown" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice8.mp3.unknown" type="audio/mpeg">
+          </audio>
+          <audio controls preload="metadata">
+            <source src="assets/voice9.mp3.unknown" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / projects -->
+    <section class="card" id="projects">
+      <h3 style="margin:0 0 8px 0;color:var(--gold)">Expériences & projets</h3>
+      <p style="margin:0;color:var(--muted)">J'ai réalisé de nombreux projets : publicités locales, narrations de vidéos éducatives, e-learning et documentaires. Disponibilité pour voix-off en arabe englais et français — adaptation rapide du ton et du rythme selon le brief.</p>
+    </section>
+
+    <!-- Contact -->
+    <section class="card" id="contact">
+      <h3 style="margin:0 0 8px 0;color:var(--gold)">Contact</h3>
+      <p style="margin:0 0 12px 0;color:var(--muted)">Pour toute demande, devis ou collaboration :</p>
+      <div class="contact">
+        <a class="btn" href="mailto:emnasamti12@gmail.com">Envoyer un email</a>
+        <a class="btn" href="assets/press-kit_emna_samti.pdf" download>Télécharger le press-kit (PDF)</a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Emna Samti — Voix off • Site généré automatiquement
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
